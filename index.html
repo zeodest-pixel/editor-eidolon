@@ -21,7 +21,7 @@
   body{
     margin:0;color:#d8d9da;
     background:
-      radial-gradient(600px 300px at 50% -80px, rgba(255,120,10,.10), transparent 70%),
+      radial-gradient(600px 300px at 50% -80px, rgba(230,181,102,.10), transparent 70%),
       #111217;
     font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
     font-size:17px;line-height:1.55;
@@ -33,7 +33,7 @@
   .cabeca{display:flex;gap:16px;align-items:center;margin:10px 0 6px}
   .icone{width:84px;height:84px;border-radius:20px;border:1px solid #2c3235;flex:none}
   h1{font-size:30px;line-height:1.12;margin:0;color:#f2f3f5;letter-spacing:-.02em}
-  h1 .acento{color:#ff780a}
+  h1 .acento{color:#e6b566}
   .versao{
     display:inline-block;margin-top:7px;padding:2px 10px;border-radius:999px;
     border:1px solid #2c3235;background:#181b1f;color:#9fa7b3;
@@ -50,9 +50,9 @@
   a.btn{
     display:flex;align-items:center;justify-content:center;gap:10px;
     min-height:68px;margin:20px 0 10px;padding:18px 14px;border-radius:12px;
-    background:linear-gradient(180deg,#ff8a1e,#f46800);color:#fff;
+    background:linear-gradient(180deg,#e6b566,#c98f3d);color:#fff;
     font-size:22px;font-weight:800;text-align:center;text-decoration:none;
-    box-shadow:0 6px 24px rgba(244,104,0,.28);
+    box-shadow:0 6px 24px rgba(201,143,61,.28);
   }
   a.btn:active{transform:scale(.98)}
   a.btn:focus-visible,summary:focus-visible{outline:3px solid #f2f3f5;outline-offset:3px}
@@ -71,7 +71,7 @@
   ol.steps li::before{
     content:counter(passo);position:absolute;left:0;top:8px;
     width:40px;height:40px;border-radius:50%;
-    background:#f46800;color:#fff;font-weight:800;font-size:20px;
+    background:#c98f3d;color:#fff;font-weight:800;font-size:20px;
     display:flex;align-items:center;justify-content:center;
   }
   ol.steps li + li{border-top:1px solid #2c3235}
@@ -81,7 +81,7 @@
   ul.recursos svg{flex:none;margin-top:3px}
   ul.recursos b{color:#f2f3f5}
   ul.recursos span{color:#9fa7b3}
-  .e-agora{border-color:#f46800}
+  .e-agora{border-color:#c98f3d}
   .e-agora[hidden]{display:none}
   details{border-top:1px solid #2c3235}
   details:first-of-type{border-top:0}
@@ -90,7 +90,7 @@
     font-weight:700;padding:12px 4px;list-style:none;color:#f2f3f5;
   }
   summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";margin-left:auto;font-size:26px;line-height:1;color:#ff780a;padding-left:12px;flex:none}
+  summary::after{content:"+";margin-left:auto;font-size:26px;line-height:1;color:#e6b566;padding-left:12px;flex:none}
   details[open] summary::after{content:"–"}
   details p{color:#9fa7b3;margin:0 4px 14px}
   details p strong{color:#f2f3f5}
@@ -105,7 +105,7 @@
          alt="Ícone do Editor EIDOLON: uma foto com montanhas e sol sobre outra camada, com uma tesoura no canto, sobre fundo escuro.">
     <div>
       <h1>Editor <span class="acento">EIDOLON</span></h1>
-      <span class="versao">Android nativo · imagens e vídeos</span>
+      <span class="versao">v2.0 · Android nativo · imagens e vídeos</span>
     </div>
   </div>
 
@@ -122,7 +122,7 @@
     Baixar o app
   </a>
   <!-- Preencher na publicação: tamanho e SHA-256 do APK final -->
-  <p class="meta">Tamanho: <strong id="apk-size">22,2 MB</strong> · Android 8 ou mais novo<br>SHA-256: <code id="apk-sha256">7d3157566a5a97346fd0882f382af8ca4a9d7e4becddb3cb9eae1632826bb25d</code></p>
+  <p class="meta">Tamanho: <strong id="apk-size">22,2 MB</strong> · Android 8 ou mais novo<br>SHA-256: <code id="apk-sha256">832eb4415a193cf85b5a77eaf0a1997afdeaa47f43df96090415b687680c822b</code></p>
   <p class="status" id="status" role="status" aria-live="polite"></p>
 
   <section class="e-agora" id="e-agora" aria-labelledby="e-agora-titulo" hidden>
@@ -143,22 +143,22 @@
       </li>
       <li>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5794f2" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="#5794f2" stroke="none"/></svg>
-        <div><b>Filtros</b><br><span>Ajustes e efeitos pra foto ficar do teu jeito.</span></div>
+        <div><b>18 filtros + ajustes finos</b><br><span>Exposição, temperatura, sombras, vinheta, grão, efeitos e automático de 1 toque.</span></div>
       </li>
       <li>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff780a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5h14M12 5v14"/></svg>
-        <div><b>Texto</b><br><span>Escreve por cima da imagem, onde e como quiser.</span></div>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e6b566" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5h14M12 5v14"/></svg>
+        <div><b>Texto, desenho e adesivos</b><br><span>Vários textos, pincel neon/marcador, formas, molduras e colagem de até 9 fotos.</span></div>
       </li>
       <li>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#73bf69" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg>
-        <div><b>Camadas</b><br><span>Empilha imagens e textos, cada um no seu lugar.</span></div>
+        <div><b>Camadas de verdade</b><br><span>Mover, girar, duplicar, reordenar, opacidade e mistura — com desfazer/refazer.</span></div>
       </li>
       <li>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5794f2" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="13" height="13" rx="2"/><rect x="8" y="8" width="13" height="13" rx="2"/></svg>
         <div><b>Misturar fundos</b><br><span>Troca e combina o fundo atrás do recorte.</span></div>
       </li>
       <li>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff780a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e6b566" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
         <div><b>Templates</b><br><span>Modelos prontos pra começar sem tela em branco.</span></div>
       </li>
       <li>
@@ -171,7 +171,7 @@
   <section aria-labelledby="como-instalar">
     <h2 id="como-instalar">Como instalar, em 2 passos</h2>
     <ol class="steps">
-      <li>Toca no botão laranja <strong>Baixar o app</strong> aqui em cima. O arquivo se chama <strong>Editor-EIDOLON.apk</strong> — APK é o arquivo de instalação de um app Android.</li>
+      <li>Toca no botão dourado <strong>Baixar o app</strong> aqui em cima. O arquivo se chama <strong>Editor-EIDOLON.apk</strong> — APK é o arquivo de instalação de um app Android.</li>
       <li>Toca no arquivo baixado e depois em <strong>Instalar</strong>. Pronto: o Editor EIDOLON aparece na tua tela inicial.</li>
     </ol>
     <p class="suave">Se o Android mostrar algum aviso no caminho, o resgate aqui embaixo explica cada um.</p>
@@ -192,12 +192,12 @@
 
     <details>
       <summary>Deu “app não instalado”. O que eu faço?</summary>
-      <p>Quase sempre é download incompleto. Apaga o <strong>Editor-EIDOLON.apk</strong> dos Downloads, baixa de novo pelo botão laranja desta página e instala o arquivo novo. Se tiver uma versão antiga instalada, não precisa desinstalar: instala por cima que o Android atualiza.</p>
+      <p>Quase sempre é download incompleto. Apaga o <strong>Editor-EIDOLON.apk</strong> dos Downloads, baixa de novo pelo botão dourado desta página e instala o arquivo novo. Se tiver uma versão antiga instalada, não precisa desinstalar: instala por cima que o Android atualiza.</p>
     </details>
 
     <details>
       <summary>Baixei, mas não acho o arquivo. Cadê?</summary>
-      <p>Abre o app <strong>Arquivos</strong> (ou <strong>Downloads</strong>) do celular e procura <strong>Editor-EIDOLON.apk</strong>. Também dá pra tocar na notificação de download concluído. Se não achar de jeito nenhum, baixa de novo pelo botão laranja.</p>
+      <p>Abre o app <strong>Arquivos</strong> (ou <strong>Downloads</strong>) do celular e procura <strong>Editor-EIDOLON.apk</strong>. Também dá pra tocar na notificação de download concluído. Se não achar de jeito nenhum, baixa de novo pelo botão dourado.</p>
     </details>
   </section>
 
