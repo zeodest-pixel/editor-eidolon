@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111217">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Baixar e instalar o Editor EIDOLON para Android: editor de imagens e vídeos com remoção de fundo por IA no próprio aparelho. Dois toques pra instalar.">
+<meta property="og:title" content="Editor EIDOLON — Baixar e instalar">
+<meta property="og:description" content="Editor de imagens e vídeos do Neru, Android nativo. Dois toques pra instalar.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="icon-512.png">
+<title>Editor EIDOLON — Baixar e instalar</title>
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<style>
+  /* Padrão aprovado Grafana/React Bits: escuro limpo, painéis #181b1f,
+     bordas discretas, laranja Grafana como acento. Sem roxo neon. */
+  html{background:#111217;color-scheme:dark}
+  *{box-sizing:border-box}
+  body{
+    margin:0;color:#d8d9da;
+    background:
+      radial-gradient(600px 300px at 50% -80px, rgba(255,120,10,.10), transparent 70%),
+      #111217;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:17px;line-height:1.55;
+    min-height:100svh;padding:20px 16px 44px;
+    -webkit-tap-highlight-color:transparent;
+  }
+  main{max-width:430px;margin:0 auto}
+  img{display:block;max-width:100%}
+  .cabeca{display:flex;gap:16px;align-items:center;margin:10px 0 6px}
+  .icone{width:84px;height:84px;border-radius:20px;border:1px solid #2c3235;flex:none}
+  h1{font-size:30px;line-height:1.12;margin:0;color:#f2f3f5;letter-spacing:-.02em}
+  h1 .acento{color:#ff780a}
+  .versao{
+    display:inline-block;margin-top:7px;padding:2px 10px;border-radius:999px;
+    border:1px solid #2c3235;background:#181b1f;color:#9fa7b3;
+    font-size:14px;font-weight:600;
+  }
+  .sub{color:#9fa7b3;margin:12px 0 16px;font-size:18px}
+  .sub strong{color:#f2f3f5}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+  .badges li{
+    border:1px solid #2c3235;border-radius:999px;padding:7px 12px;
+    font-size:14px;font-weight:600;color:#d8d9da;background:#181b1f;
+  }
+  .badges li b{color:#73bf69}
+  a.btn{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    min-height:68px;margin:20px 0 10px;padding:18px 14px;border-radius:12px;
+    background:linear-gradient(180deg,#ff8a1e,#f46800);color:#fff;
+    font-size:22px;font-weight:800;text-align:center;text-decoration:none;
+    box-shadow:0 6px 24px rgba(244,104,0,.28);
+  }
+  a.btn:active{transform:scale(.98)}
+  a.btn:focus-visible,summary:focus-visible{outline:3px solid #f2f3f5;outline-offset:3px}
+  .meta{text-align:center;color:#9fa7b3;font-size:15px;margin:0 0 8px;overflow-wrap:anywhere}
+  .meta code{font-size:12.5px;color:#c7ccd4}
+  .status{text-align:center;color:#73bf69;font-weight:700;min-height:26px;margin:0 0 14px}
+  section{
+    background:#181b1f;border:1px solid #2c3235;border-radius:12px;
+    padding:18px;margin:0 0 16px;
+  }
+  h2{font-size:20px;line-height:1.25;margin:0 0 12px;color:#f2f3f5}
+  p{margin:8px 0}
+  .suave{color:#9fa7b3}
+  ol.steps{margin:0;padding:0;list-style:none;counter-reset:passo}
+  ol.steps li{counter-increment:passo;position:relative;padding:10px 0 10px 54px;min-height:48px}
+  ol.steps li::before{
+    content:counter(passo);position:absolute;left:0;top:8px;
+    width:40px;height:40px;border-radius:50%;
+    background:#f46800;color:#fff;font-weight:800;font-size:20px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  ol.steps li + li{border-top:1px solid #2c3235}
+  ul.recursos{margin:0;padding:0;list-style:none}
+  ul.recursos li{display:flex;gap:12px;align-items:flex-start;padding:10px 0}
+  ul.recursos li + li{border-top:1px solid #2c3235}
+  ul.recursos svg{flex:none;margin-top:3px}
+  ul.recursos b{color:#f2f3f5}
+  ul.recursos span{color:#9fa7b3}
+  .e-agora{border-color:#f46800}
+  .e-agora[hidden]{display:none}
+  details{border-top:1px solid #2c3235}
+  details:first-of-type{border-top:0}
+  summary{
+    min-height:56px;display:flex;align-items:center;cursor:pointer;
+    font-weight:700;padding:12px 4px;list-style:none;color:#f2f3f5;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";margin-left:auto;font-size:26px;line-height:1;color:#ff780a;padding-left:12px;flex:none}
+  details[open] summary::after{content:"–"}
+  details p{color:#9fa7b3;margin:0 4px 14px}
+  details p strong{color:#f2f3f5}
+  footer{color:#6e7681;font-size:14px;text-align:center;margin-top:22px}
+  @media (prefers-reduced-motion:reduce){a.btn:active{transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="cabeca">
+    <img class="icone" src="icon-192.png" width="192" height="192"
+         alt="Ícone do Editor EIDOLON: uma foto com montanhas e sol sobre outra camada, com uma tesoura no canto, sobre fundo escuro.">
+    <div>
+      <h1>Editor <span class="acento">EIDOLON</span></h1>
+      <span class="versao">Android nativo · imagens e vídeos</span>
+    </div>
+  </div>
+
+  <p class="sub">Teu editor de <strong>imagens e vídeos</strong>, direto no celular. Instala em <strong>dois toques</strong>: baixar, depois instalar.</p>
+
+  <ul class="badges" aria-label="Destaques">
+    <li>IA <b>no aparelho</b></li>
+    <li>Sem conta, sem anúncio</li>
+    <li>Feito pro teu celular</li>
+  </ul>
+
+  <a class="btn" id="baixar" href="Editor-EIDOLON.apk" download="Editor-EIDOLON.apk">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>
+    Baixar o app
+  </a>
+  <!-- Preencher na publicação: tamanho e SHA-256 do APK final -->
+  <p class="meta">Tamanho: <strong id="apk-size">22,2 MB</strong> · Android 8 ou mais novo<br>SHA-256: <code id="apk-sha256">7d3157566a5a97346fd0882f382af8ca4a9d7e4becddb3cb9eae1632826bb25d</code></p>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+
+  <section class="e-agora" id="e-agora" aria-labelledby="e-agora-titulo" hidden>
+    <h2 id="e-agora-titulo">Baixou. E agora?</h2>
+    <ol class="steps">
+      <li>Toca no <strong>arquivo baixado</strong> — na notificação do download ou no app <strong>Arquivos / Downloads</strong>.</li>
+      <li>Toca em <strong>Instalar</strong>. Se o Android pedir, permite <strong>“instalar desta fonte”</strong> pro teu navegador e volta pra tela de instalação.</li>
+    </ol>
+    <p class="suave">Se aparecer aviso do Play Protect, toca em <strong>“Mais detalhes”</strong> e depois em <strong>“Instalar mesmo assim”</strong> — é o aviso padrão pra app fora da Play Store.</p>
+  </section>
+
+  <section aria-labelledby="recursos">
+    <h2 id="recursos">O que ele faz</h2>
+    <ul class="recursos">
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#73bf69" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8 20 19M8.5 16.2 20 5"/></svg>
+        <div><b>Remover fundo com IA</b><br><span>A IA roda no próprio aparelho — a foto não sai do celular.</span></div>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5794f2" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="#5794f2" stroke="none"/></svg>
+        <div><b>Filtros</b><br><span>Ajustes e efeitos pra foto ficar do teu jeito.</span></div>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff780a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5h14M12 5v14"/></svg>
+        <div><b>Texto</b><br><span>Escreve por cima da imagem, onde e como quiser.</span></div>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#73bf69" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg>
+        <div><b>Camadas</b><br><span>Empilha imagens e textos, cada um no seu lugar.</span></div>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5794f2" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="13" height="13" rx="2"/><rect x="8" y="8" width="13" height="13" rx="2"/></svg>
+        <div><b>Misturar fundos</b><br><span>Troca e combina o fundo atrás do recorte.</span></div>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff780a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        <div><b>Templates</b><br><span>Modelos prontos pra começar sem tela em branco.</span></div>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#73bf69" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z" fill="#73bf69" stroke="none"/></svg>
+        <div><b>Corte e legenda de vídeo</b><br><span>Corta o vídeo e coloca legenda direto no app.</span></div>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="como-instalar">
+    <h2 id="como-instalar">Como instalar, em 2 passos</h2>
+    <ol class="steps">
+      <li>Toca no botão laranja <strong>Baixar o app</strong> aqui em cima. O arquivo se chama <strong>Editor-EIDOLON.apk</strong> — APK é o arquivo de instalação de um app Android.</li>
+      <li>Toca no arquivo baixado e depois em <strong>Instalar</strong>. Pronto: o Editor EIDOLON aparece na tua tela inicial.</li>
+    </ol>
+    <p class="suave">Se o Android mostrar algum aviso no caminho, o resgate aqui embaixo explica cada um.</p>
+  </section>
+
+  <section aria-labelledby="travou">
+    <h2 id="travou">Travou? Resolve aqui</h2>
+
+    <details>
+      <summary>O Android pediu pra “permitir instalar desta fonte”. E agora?</summary>
+      <p>É normal pra app fora da Play Store. Toca em <strong>Configurações</strong> na janelinha, liga a opção <strong>“Permitir desta fonte”</strong> (em alguns celulares chama “Instalar apps desconhecidos”) pro teu navegador, volta e toca em <strong>Instalar</strong>. Depois de instalar, pode desligar a opção de novo, se quiser.</p>
+    </details>
+
+    <details>
+      <summary>Apareceu um aviso do Play Protect. É vírus?</summary>
+      <p>Não é sinal de vírus: esse aviso aparece pra quase todo app instalado fora da Play Store. Toca em <strong>“Mais detalhes”</strong> e depois em <strong>“Instalar mesmo assim”</strong>. Se o botão não aparecer, fecha o aviso, abre o arquivo de novo pelos Downloads e tenta outra vez.</p>
+    </details>
+
+    <details>
+      <summary>Deu “app não instalado”. O que eu faço?</summary>
+      <p>Quase sempre é download incompleto. Apaga o <strong>Editor-EIDOLON.apk</strong> dos Downloads, baixa de novo pelo botão laranja desta página e instala o arquivo novo. Se tiver uma versão antiga instalada, não precisa desinstalar: instala por cima que o Android atualiza.</p>
+    </details>
+
+    <details>
+      <summary>Baixei, mas não acho o arquivo. Cadê?</summary>
+      <p>Abre o app <strong>Arquivos</strong> (ou <strong>Downloads</strong>) do celular e procura <strong>Editor-EIDOLON.apk</strong>. Também dá pra tocar na notificação de download concluído. Se não achar de jeito nenhum, baixa de novo pelo botão laranja.</p>
+    </details>
+  </section>
+
+  <a class="btn" href="Editor-EIDOLON.apk" download="Editor-EIDOLON.apk">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>
+    Baixar o app
+  </a>
+  <p class="meta">Editor EIDOLON · Android 8 ou mais novo</p>
+
+  <footer>Feito pra ti, Neru — EIDOLON CORP</footer>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var btn = document.getElementById("baixar");
+  var caixa = document.getElementById("e-agora");
+  var status = document.getElementById("status");
+  if (!btn || !caixa || !status) return;
+  btn.addEventListener("click", function () {
+    caixa.hidden = false;
+    status.textContent = "Download começando — segue o “E agora?” aqui embaixo.";
+  });
+})();
+</script>
+</body>
+</html>
